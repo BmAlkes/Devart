@@ -142,9 +142,13 @@ header {
   font-weight: 500;
   color: #fff;
 }
-.hero {
+.transicao{
   width: 100%;
   height: 100vh;
+}
+.hero {
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -254,26 +258,46 @@ header {
   align-items: center;
   padding: 0 11vw;
   h2 {
-    font-size: 3.5vw;
+    font-size: clamp(38px, 4vw, 4vw);
     text-align: center;
     font-weight: 500;
   }
   p {
     margin-top: 24px;
     width: 80%;
-    font-size: clamp(16px, 1.2vw, 1.2vw);
+    font-size: clamp(20px, 1.2vw, 1.2vw);
     line-height: clamp(24px, 1.8vw, 1.8vw);
     text-align: center;
     margin-bottom: 40px;
     font-weight: 200;
   }
 }
+.retangulos{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  display: flex;
+    pointer-events: none;
+ 
+  div{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 1);
+transform: translateY(-100%);
+
+  }
+}
 .secao2 {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
 
   h2 {
     padding: 5vw;
@@ -284,14 +308,17 @@ header {
   }
 }
 .secao3{
-width: 100%;
-display: flex;
-flex-direction: column;
+  width: 100%;
+  display: flex;
+  background: black;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  z-index: 9;
+  position: relative;
   h2{
     font-size: 4vw;
-    margin-bottom: 20px;
+    margin: 60px 0px;
   }
   p{
     margin-bottom: 60px;
@@ -320,7 +347,6 @@ h2{
   text-align: center;
   font-weight: 400;
   position: absolute;
-  opacity: 0;
 }
 h2:nth-child(1){
 opacity: 1;
