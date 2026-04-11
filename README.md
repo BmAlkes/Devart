@@ -8,7 +8,7 @@ A premium landing page for **Dotvizion**, built using **HTML, CSS, and Vanilla J
 
 ## 📸 Preview
 
-![Dotvizion Preview](https://via.placeholder.com/1200x700.png?text=Dotvizion+Landing+Page)
+![Dotvizion Preview](https://github.com/BmAlkes/Devart/blob/main/img/landingPage.png?raw=true)
 
 ---
 
